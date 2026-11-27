@@ -1,0 +1,50 @@
+:root {
+  /* Identidade visual obrigatória Pet Auto */
+  --color-navy: #17324d;
+  --color-navy-dark: #102438;
+  --color-navy-light: #22476b;
+  --color-orange: #e87524;
+  --color-orange-hover: #d16419;
+  --color-orange-soft: #fdf1e8;
+  --color-white: #ffffff;
+  --color-gray-bg: #eef2f5;
+
+  /* Neutros derivados */
+  --color-surface-hover: #f7f9fb;
+  --color-border: #d6dfe7;
+  --color-border-strong: #c2ced9;
+  --color-text-primary: #17324d;
+  --color-text-body: #2c3e50;
+  --color-text-muted: #5c6f84;
+
+  /* Feedback semântico */
+  --color-success: #157f3d;
+  --color-success-bg: #ecfdf3;
+  --color-success-border: #bbf7d0;
+
+  --color-error: #b91c1c;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fecaca;
+
+  --color-warning: #a16207;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fde68a;
+
+  /* Tipografia */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Dimensões e espaçamentos */
+  --sidebar-width: 260px;
+  --header-height: 68px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Sombras discretas para visual comercial */
+  --shadow-card: 0 1px 3px rgba(23, 50, 77, 0.06), 0 1px 2px rgba(23, 50, 77, 0.04);
+  --shadow-modal: 0 18px 40px rgba(16, 36, 56, 0.22);
+  --transition-fast: 160ms ease;
+}
